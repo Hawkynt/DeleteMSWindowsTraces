@@ -2,12 +2,13 @@ name: CI
 
 on:
   push:
-    branches: [main, master]
+    branches-ignore: [main, merge-train]
   pull_request:
     branches: [main, master]
   # release.yml can call this via `uses: ./.github/workflows/ci.yml`
   # so releases run the exact same matrix as per-PR CI.
   workflow_call: {}
+  workflow_dispatch: {}
 
 # ---------------------------------------------------------------------------
 # Toolchain-agnostic CI (from ci.generic.yml) filled in for a Windows batch
