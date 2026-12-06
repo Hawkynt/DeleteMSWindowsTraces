@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="DeleteMSWindowsTraces: A single Windows batch script that removes the crap tracking what you do under Windows — it disables telemetry and data collection, strips bundled bloatware like Edge, Cortana, Maps and Bing apps, and wipes the usage traces (temp files, MRUs, jumplists, prefetch, event logs, recycle bins) that accumulate during daily work; useful when you want a machine to stop phoning home and to stop remembering, without installing yet another cleaner suite.">
+<title>DeleteMSWindowsTraces</title>
+<style>
+  .bg{fill:#ffffff}.edge{stroke:#d0d7de}.title{fill:#1f2328}.pitch{fill:#59636e}.chip{fill:#f6f8fa;stroke:#d0d7de}.chiptext{fill:#1f2328}.lang{fill:#59636e}
+  @media (prefers-color-scheme: dark){.bg{fill:#0d1117}.edge{stroke:#30363d}.title{fill:#f0f6fc}.pitch{fill:#9198a1}.chip{fill:#151b23;stroke:#3d444d}.chiptext{fill:#f0f6fc}.lang{fill:#9198a1}}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+</style>
+<clipPath id="card"><rect x="0" y="0" width="1200" height="400" rx="16"/></clipPath>
+<rect class="bg edge" x="0.5" y="0.5" width="1199" height="399" rx="16" stroke-width="1"/>
+<rect x="0" y="0" width="1200" height="8" fill="#C1F12E" clip-path="url(#card)"/>
+<circle cx="1007" cy="78" r="8" fill="#C1F12E"/>
+<text class="lang" x="1025" y="86" font-size="22">Batchfile</text>
+<text class="title" x="64" y="112" font-size="64" font-weight="700">DeleteMSWindowsTraces</text>
+<text class="pitch" x="64" y="176" font-size="26">A single Windows batch script that removes the crap tracking what you do</text>
+<text class="pitch" x="64" y="214" font-size="26">under Windows — it disables telemetry and data collection, strips bundled</text>
+<text class="pitch" x="64" y="252" font-size="26">bloatware like Edge, Cortana, Maps and Bing apps, and wipes the usage…</text>
+<rect class="chip" x="64" y="292" width="226" height="44" rx="22" stroke-width="1"/>
+<text class="chiptext" x="177" y="321" font-size="20" text-anchor="middle">Silences telemetry</text>
+<rect class="chip" x="304" y="292" width="288" height="44" rx="22" stroke-width="1"/>
+<text class="chiptext" x="448" y="321" font-size="20" text-anchor="middle">Blocks Microsoft account</text>
+<rect class="chip" x="606" y="292" width="216" height="44" rx="22" stroke-width="1"/>
+<text class="chiptext" x="714" y="321" font-size="20" text-anchor="middle">Removes bloatware</text>
+<rect class="chip" x="836" y="292" width="236" height="44" rx="22" stroke-width="1"/>
+<text class="chiptext" x="954" y="321" font-size="20" text-anchor="middle">Disables the search</text>
+</svg>

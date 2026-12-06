@@ -19,6 +19,8 @@
 
 > A single Windows batch script that removes the crap tracking what you do under Windows — it disables telemetry and data collection, strips bundled bloatware like Edge, Cortana, Maps and Bing apps, and wipes the usage traces (temp files, MRUs, jumplists, prefetch, event logs, recycle bins) that accumulate during daily work; useful when you want a machine to stop phoning home and to stop remembering, without installing yet another cleaner suite.
 
+![DeleteMSWindowsTraces](docs/hero.svg)
+
 ## 🧭 Vision
 
 Windows remembers everything you do and tells Microsoft a good deal of it, and undoing that means
